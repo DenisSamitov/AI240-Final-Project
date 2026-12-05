@@ -67,6 +67,9 @@ Both a Colab execution with scikit-learn 1.6.1 and an independent execution with
 ## Interpretation and limits
 The tree gives higher F1 and precision on this split. Logistic Regression detects four additional failures but produces 288 more false alarms. No error-cost model establishes an operational winner. Synthetic data, one holdout split and the absence of chronological or equipment-level validation limit generalization. The label represents failure at an observation and does not specify time to a future failure.
 
+## AI assistance
+
+I used AI to review the project, refine code comments, and help check that the notebook ran successfully. I completed the rest of the project work myself.
 
 ## References
 - UCI dataset and license above.
